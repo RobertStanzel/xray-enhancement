@@ -1,0 +1,4 @@
+filename,category,reason,source_page,license,license_url,author,size
+normal_01.png,normal,"clean normal PA chest, reference case",https://commons.wikimedia.org/wiki/File%3AChestNL.jpg,Public domain,,KieranMaher at English Wikibooks,512x258
+normal_02.png,normal,"normal chest, moderate contrast",https://commons.wikimedia.org/wiki/File%3AChest_Xray_1.png,CC BY 4.0,https://creativecommons.org/licenses/by/4.0,Nishanpatel86,512x512
+normal_03.png,normal,"adult male chest, high resolution film",https://commons.wikimedia.org/wiki/File%3AHuman_chest_x-ray%2C_adult_male%2C_with_central_venous_catheter.jpg,Public domain,,A medical image produced in the course of obtaining a diagnosis. Not a copyrightable work in the country of origin (Poland).,507x512
