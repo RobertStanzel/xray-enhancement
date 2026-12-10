@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), "src"))
 from xray import io_utils, metrics, pipeline  # noqa: E402
 
 DATA_DIR = Path(__file__).parent / "data" / "input"
+OUTPUT_DIR = Path(__file__).parent / "data" / "output"
 
 # Nicer captions for the stage keys that pipeline.enhance returns.
 STAGE_LABELS = {
@@ -207,16 +208,26 @@ def main() -> None:
     st.subheader("Quality metrics (original vs final)")
     metrics_table(stages["original"], stages["final"])
 
-    # Offer the final image as a PNG download.
+    # Save options: download via the browser, or save straight into the project.
+    stem = Path(name).stem or "xray"
+    out_name = f"{stem}_enhanced.png"
+    col_dl, col_save = st.columns(2)
+
     ok, buf = cv2.imencode(".png", stages["final"])
     if ok:
-        stem = Path(name).stem or "xray"
-        st.download_button(
+        col_dl.download_button(
             "Download enhanced image (PNG)",
             data=io.BytesIO(buf.tobytes()),
-            file_name=f"{stem}_enhanced.png",
+            file_name=out_name,
             mime="image/png",
+            use_container_width=True,
         )
+
+    # Save to data/output/ inside the project (save_gray makes the folder).
+    if col_save.button("Save to data/output/", use_container_width=True):
+        out_path = OUTPUT_DIR / out_name
+        io_utils.save_gray(out_path, stages["final"])
+        st.success(f"Saved to {out_path}")
 
 
 if __name__ == "__main__":

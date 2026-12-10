@@ -15,6 +15,10 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
+# Generated output images (keep the folder, not its contents)
+xray_enhance/data/output/*
+!xray_enhance/data/output/.gitkeep
+
 # Submission / local-only
 submission/
 kaggle.json

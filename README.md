@@ -51,6 +51,9 @@ The app opens in the browser. Pick a sample image (or upload your own), move the
 sliders, and compare the stages: original, denoised, global HE (baseline), CLAHE
 and the final result. A table shows the quality metrics before and after.
 
+You can download the enhanced image, or save it straight into the project with
+the "Save to data/output/" button (it goes to `xray_enhance/data/output/`).
+
 ## Tests
 
 ```bash
