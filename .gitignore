@@ -1,0 +1,25 @@
+# Local tool / editor config
+.claude/
+CLAUDE.md
+.idea/
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Submission / local-only
+submission/
+kaggle.json
+.env
+
+# OS
+Thumbs.db
+.DS_Store
