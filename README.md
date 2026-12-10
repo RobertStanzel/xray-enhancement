@@ -37,6 +37,9 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
+> Prefer a fixed version? Grab the source zip from the
+> [Releases page](https://github.com/RobertStanzel/xray-enhancement/releases).
+
 ## Run the app
 
 From the `xray_enhance` folder:
